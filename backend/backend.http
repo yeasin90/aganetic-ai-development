@@ -1,0 +1,16 @@
+@backend_HostAddress = http://localhost:5125
+
+GET {{backend_HostAddress}}/api/cars
+Accept: application/json
+
+###
+
+GET {{backend_HostAddress}}/api/cars/available
+Accept: application/json
+
+###
+
+PUT {{backend_HostAddress}}/api/cars/1/sold
+Accept: application/json
+
+###
